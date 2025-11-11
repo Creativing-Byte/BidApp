@@ -1,0 +1,11 @@
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/bin/Debug/net9.0/BidCalculator.Application.deps.json
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/bin/Debug/net9.0/BidCalculator.Application.dll
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/bin/Debug/net9.0/BidCalculator.Application.pdb
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/BidCalculator.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/BidCalculator.Application.AssemblyInfoInputs.cache
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/BidCalculator.Application.AssemblyInfo.cs
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/BidCalculator.Application.csproj.CoreCompileInputs.cache
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/BidCalculator.Application.dll
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/refint/BidCalculator.Application.dll
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/BidCalculator.Application.pdb
+/Users/usuario/Desktop/NetCore/src/BidCalculator.Application/obj/Debug/net9.0/ref/BidCalculator.Application.dll
